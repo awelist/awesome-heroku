@@ -1,33 +1,34 @@
-# Awesome Heroku [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Heroku
 
-[![DOI](https://zenodo.org/badge/1115457144.svg)](https://doi.org/10.5281/zenodo.19673377) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1115457144.svg)](https://doi.org/10.5281/zenodo.19673377)
+
+## Table of Contents
+
+- [Official Resources](#official-resources)
+- [CLI, Tooling & Workflow](#cli-tooling-workflow)
+- [Buildpacks & Runtimes](#buildpacks-runtimes)
+- [Databases & Storage Add-ons](#databases-storage-add-ons)
+- [Caching, Queues & Messaging](#caching-queues-messaging)
+- [Monitoring, Logging & Observability](#monitoring-logging-observability)
+- [Security, Auth & Compliance](#security-auth-compliance)
+- [CI/CD & Automation](#cicd-automation)
+- [Frameworks & Starters](#frameworks-starters)
+- [Scaling & Performance](#scaling-performance)
+- [Learning Resources](#learning-resources)
+  - [Tutorials](#tutorials)
+  - [Guides](#guides)
+  - [Courses](#courses)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
 > A curated list of platforms, tools, buildpacks, add-ons, workflows, and learning resources for building, deploying, and scaling applications on **Heroku**.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official Resources](#official-resources)
-- [CLI, Tooling & Workflow](#cli-tooling--workflow)
-- [Buildpacks & Runtimes](#buildpacks--runtimes)
-- [Databases & Storage Add-ons](#databases--storage-add-ons)
-- [Caching, Queues & Messaging](#caching-queues--messaging)
-- [Monitoring, Logging & Observability](#monitoring-logging--observability)
-- [Security, Auth & Compliance](#security-auth--compliance)
-- [CI/CD & Automation](#cicd--automation)
-- [Frameworks & Starters](#frameworks--starters)
-- [Scaling & Performance](#scaling--performance)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Official Resources
 
@@ -115,16 +116,19 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Learning Resources
 
 ### Tutorials
+
 - [Getting Started on Heroku](https://devcenter.heroku.com/start) – Official quickstarts for supported languages.
 - [Heroku Dev Center Tutorials](https://devcenter.heroku.com/categories/tutorials) – Step-by-step guides for common tasks.
 - [Deploying with Docker on Heroku](https://devcenter.heroku.com/articles/container-registry-and-runtime) – Guide for container-based deployments.
 
 ### Guides
+
 - [Heroku Best Practices](https://devcenter.heroku.com/articles/best-practices) – Recommendations for secure and scalable apps.
 - [Twelve-Factor App](https://12factor.net/) – Methodology that inspired Heroku’s platform design.
 - [Heroku Security Guide](https://devcenter.heroku.com/articles/security) – Security concepts and platform protections.
 
 ### Courses
+
 - *Deploying Production Apps on Heroku* – Practical course on Heroku workflows.
 - *Rails + Heroku in Production* – Course focused on Ruby on Rails deployment.
 - *Python Web Apps on Heroku* – End-to-end Flask/Django deployment training.
